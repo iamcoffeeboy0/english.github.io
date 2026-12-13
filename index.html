@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>End of Course Written Exam – Files 1 to 4A</title>
+<meta name="claude:search" content="Interactive English end-of-course written exam styled like a marked paper test. Covers grammar (question formation, comparatives, present perfect, narrative tenses, future perfect) and vocabulary (idioms, compound adjectives, illnesses, clothes, air travel, weather). Fill in the blanks, pick answers, then correct to see ticks and a score.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<style>
+:root{--desk:#d9dadf;--paper:#fffefb;--text:#1d1d22;--muted:#6b6b75;--line:#c9c7bf;--ink:#1a3fb0;--ok:#168a46;--bad:#c92a2a;--chip:#f1efe8;--sel:#dfe7ff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--desk:#121316;--paper:#1e1f24;--text:#e9e6dc;--muted:#9a9aa6;--line:#43444d;--ink:#8fb0ff;--ok:#5fd08a;--bad:#ff7b7b;--chip:#2a2b32;--sel:#2c3a66}}
+:root[data-theme="dark"]{--desk:#121316;--paper:#1e1f24;--text:#e9e6dc;--muted:#9a9aa6;--line:#43444d;--ink:#8fb0ff;--ok:#5fd08a;--bad:#ff7b7b;--chip:#2a2b32;--sel:#2c3a66}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--desk);color:var(--text);font-family:"Source Serif 4",Georgia,serif;line-height:1.55}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--desk);z-index:10}
+.sheet{max-width:820px;margin:20px auto 110px;background:var(--paper);padding:34px 40px 40px;box-shadow:0 2px 18px rgba(0,0,0,.18);position:relative}
+@media(max-width:600px){.sheet{margin:0 0 110px;padding:22px 16px}}
+.top{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap}
+.school{font-weight:700;font-size:1.05rem}
+.name{display:flex;align-items:baseline;gap:8px;margin-top:6px}
+.name input{font:700 1.5rem Caveat,cursive;color:var(--ink);border:0;border-bottom:1px solid var(--text);background:transparent;width:240px;max-width:60vw}
+h1{text-align:center;font-size:1.1rem;margin:22px 0 6px;text-decoration:underline}
+.sub{text-align:center;color:var(--muted);font-size:.9rem;margin:0 0 8px}
+.score{display:flex;gap:14px;align-items:center;font-family:Caveat,cursive;color:var(--ink);font-size:1.5rem;font-weight:700}
+.circle{width:78px;height:78px;border:3px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-size:2rem;transform:rotate(-6deg);opacity:.25}
+.done .circle{opacity:1}
+.part{font-size:1.15rem;font-weight:700;text-decoration:underline;margin:30px 0 4px}
+.sec h3{font-size:1rem;margin:20px 0 2px}
+.sec h3 em{font-weight:400}
+.mk{font-family:Caveat,cursive;color:var(--ink);font-size:1.45rem;margin-left:6px}
+ol{margin:6px 0 0;padding-left:26px}
+li{margin:7px 0}
+input.b{font:600 1.35rem/1 Caveat,cursive;color:var(--ink);border:0;border-bottom:1.5px solid var(--text);background:transparent;padding:0 2px;text-align:center;border-radius:0;min-width:3.5ch}
+input.b:focus-visible,.name input:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.hint{color:var(--muted)}
+.t{font-family:Caveat,cursive;font-weight:700;font-size:1.4rem;margin-left:3px}
+.t.ok{color:var(--ok)}.t.bad{color:var(--bad)}
+.rev{color:var(--ink)}
+.fix{font:700 1.35rem Caveat,cursive;color:var(--ok);margin-left:2px}
+.opts{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.opt{font:inherit;font-size:.95rem;background:var(--chip);color:var(--text);border:1px solid var(--line);border-radius:6px;padding:3px 10px;cursor:pointer}
+.opt[aria-checked=true]{background:var(--sel);border-color:var(--ink);color:var(--ink);font-weight:600}
+.opt.ok{border-color:var(--ok);color:var(--ok)}
+.opt.bad{border-color:var(--bad);color:var(--bad);text-decoration:line-through}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:var(--paper);border-top:1px solid var(--line);z-index:5}
+.bar button{font:600 .95rem "Source Serif 4",Georgia,serif;padding:9px 16px;border-radius:8px;border:1px solid var(--line);background:var(--chip);color:var(--text);cursor:pointer}
+.bar .main{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.msg{color:var(--muted);font-size:.85rem}
+@media print{.bar{display:none}.sheet{box-shadow:none;margin:0}}
+</style>
+</head>
+<body>
+<main class="sheet" id="sheet">
+ <div class="top">
+  <div>
+   <div class="school">Cambridge House English Schools</div>
+   <div class="name">Name: <input id="nm" aria-label="Name" autocomplete="off"></div>
+  </div>
+  <div class="score"><div><div id="gs">G –</div><div id="vs">V –</div></div><div class="circle" id="pc">–</div></div>
+ </div>
+ <h1>END OF COURSE WRITTEN EXAM</h1>
+ <p class="sub" id="sub">Files 1 – 4A</p>
+ <div class="opts" id="tabs" style="justify-content:center;margin-bottom:6px"></div>
+ <div id="exam"></div>
+</main>
+<div class="bar">
+ <button class="main" id="chk">Corregir</button>
+ <button class="main" id="nxt" hidden>Siguiente examen</button>
+ <button id="shw">Ver respuestas</button>
+ <button id="rst">Empezar de nuevo</button>
+ <span class="msg" id="msg">Rellena el examen y pulsa Corregir.</span>
+</div>
+<script>
+const E1=[
+{h:"A) GRAMMAR",s:[
+{t:"Question formation",i:"Complete the questions with one word.",m:3,k:"f",x:[
+"Who {told} you the news about the job?",
+"What {were} you looking at through the window?",
+"How long {does} it take to get to the airport?",
+"{What|Which} kind of music do you like best?",
+"Who {would} you most like to meet?",
+"What {has} happened to your arm?"]},
+{t:"Auxiliary verbs",i:"Complete with the correct auxiliary verb.",m:3,k:"f",x:[
+"I love jazz, and so {does} my brother.",
+"She hasn’t been to Rome, but I {have}.",
+"He can’t swim, and neither {can} I.",
+"I didn’t go to the party, but my sister {did}.",
+"You’ve seen this film, {haven’t} you?",
+"“I like tea.” “So {do} I.”"]},
+{t:"The… the… + comparatives",i:"Complete with the comparative form of the word in brackets.",m:3,k:"f",x:[
+"The {hotter} (hot) the weather, the more water you need.",
+"The more you practise, the {better} (good) you get.",
+"The earlier we leave, the {earlier} (early) we arrive.",
+"The {longer} (long) I wait, the angrier I get.",
+"The more you study, the {easier} (easy) it becomes.",
+"The {cheaper} (cheap) the hotel, the worse the service."]},
+{t:"Present perfect simple and continuous",i:"Put the verbs in brackets into the correct tense.",m:4,k:"f",x:[
+"I {have been waiting} (wait) for an hour and he still hasn’t come.",
+"She {has written|’s written} (write) three emails this morning.",
+"My hands are dirty because I {have been repairing} (repair) the bike.",
+"He {has broken|’s broken} (break) his leg, so he can’t play.",
+"I {have read} (read) that book three times.",
+"They {haven’t seen|have not seen} (not / see) each other since June."]},
+{t:"Adjective order",i:"Multiple choice. Choose the correct answer.",m:2,k:"c",x:[
+["She bought a ___ dress.",["silk red beautiful","beautiful red silk","red beautiful silk","silk beautiful red"],1],
+["He has ___ hair.",["black short curly","curly short black","short curly black","short black curly"],2],
+["We stayed in a ___ hotel.",["old big stone","big old stone","stone big old","big stone old"],1],
+["I love my ___ bag.",["leather brown new","new brown leather","brown new leather","new leather brown"],1]]},
+{t:"Narrative tenses",i:"Put the verbs in brackets into the correct past tense.",m:4,k:"f",x:[
+"When I got home, my sister {was cooking} (cook) dinner.",
+"I was tired because I {had been working} (work) all day.",
+"By the time we arrived, the film {had already started|had started already} (already / start).",
+"She {was walking} (walk) down the street when it began to rain.",
+"His eyes were red because he {had been crying} (cry).",
+"After he {had finished} (finish) lunch, he went out."]},
+{t:"so / such … that",i:"Multiple choice. Choose the correct answer.",m:3,k:"c",x:[
+["It was ___ a cold day that we stayed in.",["so","such","such a","too"],2],
+["The film was ___ boring that I fell asleep.",["so","such","such a","too"],0],
+["She is ___ good singer that everyone loves her.",["so","such","such a","too"],2],
+["They were ___ tired that they couldn’t walk.",["so","such","such a","too"],0],
+["It was ___ good weather that we went swimming.",["so","such","such a","too"],1]]},
+{t:"Future perfect and future continuous",i:"Put the verbs in brackets into the correct future form.",m:4,k:"f",x:[
+"By 2030, I {will have finished} (finish) university.",
+"This time tomorrow, I {will be lying} (lie) on the beach.",
+"Don’t call at eight; we {will be having} (have) dinner.",
+"By the time you arrive, she {will have left} (leave).",
+"In June, they {will have been} (be) married for ten years.",
+"At noon tomorrow he {will be flying} (fly) to Paris."]},
+{t:"Position of adverbs",i:"Multiple choice. Choose the correct answer.",m:2,k:"c",x:[
+["Choose the correct sentence.",["I always am late.","I am always late.","Always I am late.","I am late always."],1],
+["Choose the correct sentence.",["She speaks fluently English.","She speaks English fluently.","She fluently speaks English well.","Fluently she English speaks."],1],
+["He drives ___; he has had three accidents.",["careless","carelessly","careful","carefully"],1],
+["She has ___ finished her homework – it’s done.",["already","yet","still","ago"],0]]}
+]},
+{h:"B) VOCABULARY",s:[
+{t:"Illnesses and injuries",i:"Complete the missing word. You have the first letter.",m:3,k:"l",x:[
+"He ate some prawns that were off and now he has food p{oisoning}.",
+"It was so hot in the room that he f{ainted}.",
+"She’s sneezing a lot and has a c{ough}. I think she has a cold.",
+"He was stung by a wasp and now he has an a{llergic} reaction.",
+"I’ve got a b{lister} on my foot from my new shoes.",
+"He’s very pale and feels d{izzy}, as if everything is spinning round."]},
+{t:"Phrasal verbs connected with illness",i:"Complete with: lie down, pass out, come round, get over, throw up.",m:3,k:"f",x:[
+"Please {lie down} on the couch. I’m going to examine you.",
+"After two hours in the sun, I {passed out} and fell on the floor.",
+"When I {came round}, I was lying on the floor.",
+"It often takes a long time to {get over} flu.",
+"I felt sick and had to run to the bathroom to {throw up}."]},
+{t:"Clothes and fashion: adjectives",i:"Complete with: casual, classic, old-fashioned, scruffy, smart.",m:3,k:"f",x:[
+"She always wears {smart} clothes to work – she hates dressing informally.",
+"He looks really {scruffy}. His clothes are old and a bit dirty.",
+"That tie’s a bit {old-fashioned}! Is it your dad’s?",
+"I like wearing {classic} clothes that don’t go out of fashion.",
+"On Saturdays I wear {casual} clothes: jeans and a T-shirt."]},
+{t:"Clothes and fashion: verbs and patterns",i:"Choose the correct answer.",m:3,k:"c",x:[
+["These jeans don’t ___ me. They’re too small.",["fit","suit","match"],0],
+["That skirt really ___ you. You look great in it.",["fits","suits","matches"],1],
+["Your bag ___ your shoes. They’re almost the same colour.",["fits","suits","matches"],2],
+["I’m going to a party tonight, so I’m going to ___.",["dress up","hang up","get undressed"],0],
+["A shirt with lines is ___; a shirt with squares is checked.",["striped","spotted","plain"],0],
+["A top with no sleeves is ___.",["hooded","sleeveless","polo-neck"],1]]},
+{t:"Air travel",i:"Complete the missing word. You have the first letter.",m:3,k:"l",x:[
+"You go through s{ecurity} before you enter the departures area.",
+"Planes take off and land on the r{unway}.",
+"After landing, you collect your luggage at b{aggage} reclaim.",
+"Passengers travelling first class can wait in the VIP l{ounge}.",
+"I always suffer from j{et} lag because of the time difference.",
+"The plane shook a lot because of the t{urbulence}."]},
+{t:"Travel, trip or journey?",i:"Choose the correct word.",m:2,k:"c",x:[
+["Have a good ___! I hope the weather’s great!",["travel","trip","journey"],1],
+["Do you have to ___ much in your job?",["travel","trip","journey"],0],
+["The ___ from London to Madrid takes two hours.",["travel","trip","journey"],2],
+["We’re going on a five-day ___ to the mountains.",["travel","trip","journey"],1]]},
+{t:"Phrasal verbs related to air travel",i:"Complete with a phrasal verb in the past tense: check in, fill in, get off, get on, take off.",m:3,k:"f",x:[
+"I {checked in} online the day before I was going to fly.",
+"As soon as I {got on} the plane, I put my bag in the overhead locker.",
+"The plane {took off} late because of the bad weather.",
+"I {filled in} the immigration form which the cabin crew gave me.",
+"When I {got off} the plane, I felt exhausted after the long flight."]},
+{t:"Confusing adverbs",i:"Choose the correct adverb.",m:4,k:"c",x:[
+["I’ve been all over the USA – I’ve ___ been to Alaska!",["ever","even"],1],
+["I hate it when people arrive ___ for meetings.",["late","lately"],0],
+["I haven’t heard from Mike ___. He must be very busy.",["late","lately"],1],
+["I love most kinds of music, but ___ jazz.",["especially","specially"],0],
+["My wedding dress was ___ made for me by a dressmaker.",["especially","specially"],1],
+["I’ve ___ finished my book. I’m on the last chapter.",["near","nearly"],1],
+["He trains very ___ – at least three hours a day.",["hard","hardly"],0],
+["It’s incredibly foggy. I can ___ see anything.",["hard","hardly"],1]]},
+{t:"Comment adverbs",i:"Complete with: apparently, basically, certainly, eventually, ideally, obviously.",m:3,k:"f",x:[
+"It took us five hours to get there, but {eventually} we were able to relax.",
+"{Ideally}, we’d go to Australia if we could afford it.",
+"{Basically}, it’s quite a simple idea.",
+"I thought they’d broken up, but {apparently} they’re back together again.",
+"I’m {certainly} never going back to that restaurant. It was awful!",
+"She’s only 14, so {obviously} she can’t stay at home on her own."]},
+{t:"Compound adjectives (personality)",i:"Complete with: absent-minded, big-headed, easy-going, narrow-minded, self-centred, strong-willed, tight-fisted, two-faced, well-behaved.",m:4,k:"f",x:[
+"He always forgets his keys – he’s so {absent-minded}.",
+"He never pays for anything – he’s really {tight-fisted}.",
+"She only thinks about herself – she’s so {self-centred}.",
+"He won’t listen to other opinions – he’s {narrow-minded}.",
+"She’s nice to your face but criticises you behind your back – she’s {two-faced}.",
+"He’s relaxed and never gets angry – he’s very {easy-going|laid-back}."]},
+{t:"Weather: what’s it like?",i:"Complete with: boiling, chilly, humid, mild, pouring, showers.",m:3,k:"f",x:[
+"It’s {chilly}: unpleasantly cold, so take a coat.",
+"It’s {boiling}: unpleasantly hot.",
+"It’s {mild}: pleasant, not cold.",
+"It’s {humid}: warm and wet, but not raining.",
+"There are {showers}: it’s raining intermittently.",
+"It’s {pouring}: it’s raining a lot."]},
+{t:"Extreme weather",i:"Complete the missing word. You have the first letter.",m:3,k:"l",x:[
+"A long, dry period with no rain is a d{rought}.",
+"A snow storm with very strong winds is a b{lizzard}.",
+"The loud noise you hear during a storm is t{hunder}.",
+"Small balls of ice that fall like rain are h{ail}.",
+"A violent storm with very strong winds is a h{urricane}.",
+"The season when it rains a lot in southern Asia is the m{onsoon}."]}
+]}];
+
+const SEC=[["Question formation","Complete the questions with one word.",3,"f"],["Auxiliary verbs","Complete with the correct auxiliary verb.",3,"f"],["The… the… + comparatives","Complete with the comparative form of the word in brackets.",3,"f"],["Present perfect simple and continuous","Put the verbs in brackets into the correct tense.",4,"f"],["Adjective order","Multiple choice. Choose the correct answer.",2,"c"],["Narrative tenses","Put the verbs in brackets into the correct past tense.",4,"f"],["so / such … that","Multiple choice. Choose the correct answer.",3,"c"],["Future perfect and future continuous","Put the verbs in brackets into the correct future form.",4,"f"],["Position of adverbs","Multiple choice. Choose the correct answer.",2,"c"]];
+const SEV=[["Illnesses and injuries","Complete the missing word. You have the first letter.",3,"l"],["Phrasal verbs connected with illness","Complete with: lie down, pass out, come round, get over, throw up.",3,"f"],["Clothes and fashion: adjectives","Complete with: casual, classic, old-fashioned, scruffy, smart.",3,"f"],["Clothes and fashion: verbs and patterns","Choose the correct answer.",3,"c"],["Air travel","Complete the missing word. You have the first letter.",3,"l"],["Travel, trip or journey?","Choose the correct word.",2,"c"],["Phrasal verbs related to air travel","Complete with a phrasal verb in the past tense: check in, fill in, get off, get on, take off.",3,"f"],["Confusing adverbs","Choose the correct adverb.",4,"c"],["Comment adverbs","Complete with: apparently, basically, certainly, eventually, gradually, ideally, in fact, obviously.",3,"f"],["Compound adjectives (personality)","Complete with a compound adjective from the Vocabulary Bank list.",4,"f"],["Weather: what’s it like?","Complete with: below zero, boiling, breeze, chilly, cool, damp, drizzling, freezing, humid, mild, pouring, scorching, showers, warm.",3,"f"],["Extreme weather","Complete the missing word. You have the first letter.",3,"l"]];
+const mk=(g,v)=>{const f=(S,a)=>a.map((x,i)=>({t:S[i][0],i:S[i][1],m:S[i][2],k:S[i][3],x}));return[{h:"A) GRAMMAR",s:f(SEC,g)},{h:"B) VOCABULARY",s:f(SEV,v)}]};
+const SS=["so","such","such a","too"],TJ=["travel","trip","journey"],FS=["fit","suit","match"],FS2=["fits","suits","matches"];
+const E2=mk([
+["Who {did} you meet at the party?","Where {does} your sister work?","{Whose} bag is this? It’s not mine.","Who {are} you waiting for?"],
+["She doesn’t like fish, and neither {do} I.","I’ve never been to Peru, but my brother {has}.","We went to the beach, and so {did} they.","You aren’t ill, {are} you?"],
+["The {harder} (hard) you work, the more you earn.","The {less} (little) I eat, the more tired I feel.","The more expensive the hotel, the {better} (good) the service.","The {sooner} (soon) you start, the sooner you’ll finish."],
+["She {has been learning} (learn) Spanish for two years.","I {have lost} (lose) my phone. Have you seen it?","They {have been} (be) to Rome three times.","His eyes are red. He {has been crying} (cry)."],
+[["She wore a ___ scarf.",["silk long red","long red silk","red long silk","silk red long"],1],["I have a ___ car.",["new German small","small new German","German small new","new small German"],1],["He lives in a ___ house.",["wooden old big","big old wooden","old wooden big","wooden big old"],1],["They bought a ___ table.",["round glass beautiful","beautiful round glass","glass round beautiful","round beautiful glass"],1]],
+["I {was sleeping} (sleep) when the phone rang.","She was angry because he {had broken} (break) her laptop.","We {had been driving} (drive) for six hours when the car broke down.","When I arrived, they {had already left|had left already} (already / leave)."],
+[["It was ___ a long film that I left early.",SS,2],["She was ___ nervous that she couldn’t speak.",SS,0],["They have ___ nice children that everyone loves them.",SS,1],["He ran ___ fast that nobody could catch him.",SS,0]],
+["By next year, she {will have graduated} (graduate).","At 9 pm tonight, I {will be watching} (watch) the match.","By the time he’s 30, he {will have bought} (buy) a house.","This time next week, we {will be skiing} (ski) in Austria."],
+[["Choose the correct sentence.",["He never is on time.","He is never on time.","Never he is on time.","He is on time never."],1],["Choose the correct sentence.",["I don’t watch often TV.","I often don’t watch TV.","I don’t often watch TV.","I watch don’t often TV."],2],["The test was ___ easy; everyone passed.",["extreme","extremely","extremes","extremity"],1],["He opened the door ___.",["quiet","quietly","quietness","quieter"],1]]
+],[
+["I think I’ve got the f{lu}: I ache all over.","He’s been to the toilet five times; he has d{iarrhoea}.","She cut her finger and it’s b{leeding}.","I got s{unburn} after a day on the beach."],
+["He {came round} a few minutes after the accident.","I’m still trying to {get over} my cold.","The baby cried and then {threw up}.","If you feel dizzy, {lie down} for a while."],
+["It’s a {classic} black dress that never goes out of style.","Those flared trousers are really {old-fashioned}.","He wears {casual} clothes at weekends: trainers and jeans.","Your shirt is dirty and your hair is a mess – you look {scruffy}."],
+[["That jacket is too tight; it doesn’t ___ me.",FS,0],["Blue really ___ you.",FS2,1],["Please ___ your coat; don’t leave it on the chair.",["hang up","dress up","get changed"],0],["A top with a hood is ___.",["hooded","sleeveless","polo-neck"],0]],
+["You must show your b{oarding} pass at the gate.","Please go to the check-in d{esk}.","Our c{onnecting} flight was two hours late.","I always choose an a{isle} seat."],
+[["We had a lovely ___ to Italy last summer.",TJ,1],["The ___ took six hours by train.",TJ,2],["I love to ___ and see new places.",TJ,0],["The bus ___ was long and tiring.",TJ,2]],
+["The flight was late, but it finally {took off} at midnight.","I {checked in} at the desk and got my boarding pass.","We {got off} the plane and went to baggage reclaim.","I {filled in} a form on the plane."],
+[["Have you ___ been to Japan?",["ever","even"],0],["I was so tired I ___ fell asleep at the table.",["ever","even"],1],["She arrived ___, so we started without her.",["late","lately"],0],["I’ve been feeling tired ___.",["late","lately"],1],["Is there a post office ___?",["near","nearly"],0],["Wait, she’s ___ ready; give her two minutes.",["near","nearly"],1]],
+["{Apparently}, it’s going to rain all week, according to the radio.","We waited for an hour and {eventually} the bus came.","{Obviously}, you can’t drive without a licence.","{Certainly}, I’ll help you move on Saturday."],
+["He’s very {good-tempered}; he never gets angry.","The children were very {well-behaved} at the restaurant.","She’s a {well-balanced} person: calm and sensible.","He’s so {big-headed}; he thinks he’s better than everyone."],
+["It’s {cool}: quite cold.","It’s {warm}: pleasant and hot-ish.","It’s {freezing}: very cold.","It’s {drizzling}: raining lightly."],
+["A f{lood} happens when everything is covered with water.","L{ightning} is a flash of very bright light in the sky.","A h{eatwave} is a period of unusually hot weather.","A c{yclone} is a violent storm with very strong winds."]
+]);
+const E3=mk([
+["What {did} you do last night?","Who {does} this bag belong to?","How often {do} you go to the gym?","{Which} of these two bags is yours?"],
+["I’ve finished, and so {has} Tom.","She doesn’t smoke, but he {does}.","He’s late, {isn’t} he?","We won’t be late, {will} we?"],
+["The {bigger} (big) the car, the more petrol it uses.","The {warmer} (warm) the weather, the happier I feel.","The faster you drive, the {more dangerous} (dangerous) it is.","The {younger} (young) you are, the easier it is to learn languages."],
+["He {has been working} (work) here since 2019.","We {have already seen} (already / see) that film.","She {has been running} (run) and she’s out of breath.","I {haven’t finished|have not finished} (not / finish) my homework yet."],
+[["She has ___ eyes.",["green big beautiful","beautiful big green","big green beautiful","green beautiful big"],1],["He drives a ___ car.",["red old Italian","old red Italian","Italian old red","old Italian red"],1],["I bought a ___ jacket.",["leather black new","new black leather","black new leather","leather new black"],1],["We found a ___ box.",["little wooden old","small old wooden","wooden small old","old wooden small"],1]],
+["While she {was reading} (read), the lights went out.","He was sweating because he {had been running} (run).","The train {had left} (leave) when we got to the station.","I {was driving} (drive) home when I saw the accident."],
+[["It was ___ hot that we couldn’t sleep.",SS,0],["He told us ___ a funny story that we laughed for hours.",SS,2],["There was ___ much traffic that we were late.",SS,0],["They are ___ kind people that everyone helps them.",SS,1]],
+["By Friday, they {will have painted} (paint) the house.","Tomorrow at 8 am, I {will be taking} (take) an exam.","Next year she {will have lived} (live) here for ten years.","In an hour we {will be landing} (land) in Madrid."],
+[["Choose the correct sentence.",["She has been never to Rome.","She has never been to Rome.","She never has been to Rome.","Never she has been to Rome."],1],["___, nobody was hurt in the accident.",["Luckily","Lucky","Luck","Luckless"],0],["He speaks English very ___.",["good","well","goodly","best"],1],["She ___ goes to the cinema on Sundays.",["usually","usual","usualy","use"],0]]
+],[
+["I’ve got a r{ash} on my arm; it’s very itchy.","He s{prained} his ankle playing football.","The child was c{hoking} on a piece of steak.","I’ve got a terrible s{tomach} ache."],
+["She {passed out} when she saw the blood.","How long did it take you to {get over} the flu?","He felt so sick that he {threw up}.","I {came round} in the ambulance."],
+["I have to look {smart} for my job interview.","Her style is very {classic}: a white shirt and a navy blazer.","Nobody wears that now; it’s so {old-fashioned}.","You can wear {casual} clothes to the party."],
+[["These shoes ___ my dress perfectly.",FS,2],["I need to ___ before dinner; I’m covered in mud.",["get changed","hang up","go with"],0],["A shirt with dots is ___.",["striped","spotted","plain"],1],["A top with a neck shaped like the letter V is ___.",["V-neck","hooded","sleeveless"],0]],
+["A flight with no stops is a d{irect} flight.","The d{epartures} board shows the flight times.","Please fasten your s{eat} belts.","I need to pass through c{ustoms} with my luggage."],
+[["She loves to ___ around Asia.",TJ,0],["It’s a long ___ to the airport.",TJ,2],["Our school ___ to the museum was great.",TJ,1],["Business ___ costs a lot of money.",TJ,0]],
+["Passengers {got on} the plane through the front door.","He {checked in} his suitcase at the desk.","The plane {took off} on time.","I {got off} at Madrid and took a taxi."],
+[["She’s tired because she works ___.",["hard","hardly"],0],["I ___ know him; we’ve met once.",["hard","hardly"],1],["I like all pasta, but I like lasagne ___.",["especially","specially"],0],["This cake was ___ made for your birthday.",["especially","specially"],1],["Have you finished your homework ___?",["still","yet"],1],["He ___ lives with his parents.",["still","yet"],0]],
+["{Basically}, the plan is to leave early.","{Ideally}, I’d like a bigger flat.","{Gradually}, she began to feel better.","I thought it would be hard, but {in fact} it was easy."],
+["She never changes her mind; she’s very {strong-willed}.","I’m so {absent-minded} that I forgot my keys.","She’s {open-minded} and listens to every opinion.","He’s {laid-back|easy-going}: nothing worries him."],
+["It’s {damp}: slightly wet.","It’s {below zero}: minus ten degrees.","There’s a {breeze}: a light wind.","It’s {scorching}: unpleasantly hot."],
+["There has been a d{rought} for months; the rivers are dry.","The sky went dark and we heard t{hunder}.","The mountain road was closed because of a b{lizzard}.","H{ail} damaged the cars in the street."]
+]);
+const sc=(a,x)=>({t:a[0],i:a[1],m:a[2],k:a[3],x});
+const g4=[
+["What {happened} to your leg?","Who {did} you go on holiday with?","How {long} does the flight take?","{Where} were you born?"],
+["I’m tired, and so {is} she.","He doesn’t work here, but his wife {does}.","You’ve been to Italy, {haven’t} you?","They can’t come, and neither {can} we."],
+["The {colder} (cold) the water, the less I want to swim.","The {more} you read, the more vocabulary you learn.","The {later} (late) we go, the fewer people there will be.","The {more expensive} (expensive) the restaurant, the smaller the portions."],
+["How long {have you been living} (you / live) here?","She {has just finished} (just / finish) her exam.","He’s tired because he {has been studying} (study) all night.","We {haven’t met|have not met} (not / meet) your parents yet."],
+[["He wore a ___ hat.",["black funny old","funny old black","old black funny","black old funny"],1],["I like her ___ dress.",["long red silk","silk long red","red silk long","long silk red"],0],["It’s a ___ vase.",["beautiful old Chinese","Chinese old beautiful","old beautiful Chinese","beautiful Chinese old"],0],["She has ___ hair.",["long straight blonde","blonde long straight","straight long blonde","long blonde straight"],0]],
+["She {was crying} (cry) when I came in.","By the time I got there, they {had eaten} (eat) everything.","He {had been playing} (play) tennis, so he was tired.","We {were having} (have) lunch when the fire alarm went off."],
+[["It was ___ a good meal that we went back.",SS,2],["The bag was ___ heavy that I couldn’t lift it.",SS,0],["She has ___ long hair that she can sit on it.",SS,1],["He was ___ an annoying boy that nobody liked him.",SS,2]],
+["By 2040, scientists {will have found} (find) a cure.","Don’t phone at seven; I {will be cooking} (cook).","By midnight, we {will have been} (be) here for twelve hours.","Next summer, he {will be working} (work) in Berlin."],
+[["Choose the correct sentence.",["I have always wanted to travel.","I always have wanted to travel.","I have wanted always to travel.","Always I have wanted to travel."],0],["She ___ arrives on time.",["usually","usual","usually is","is usually"],0],["He ___ the answer.",["probably knows","knows probably","probable knows","knows probable"],0],["She spoke ___.",["angrily","angry","anger","angered"],0]],
+["Last week I {bought} (buy) a new laptop.","She {flew} (fly) to Rome yesterday.","He {caught} (catch) the last train.","They {wrote} (write) to me from Spain."]];
+const gs4=SEC.concat([["Irregular past forms","Write the past simple of the verb in brackets.",2,"f"]]);
+const v4=[
+["Illnesses and injuries: symptoms","Complete the missing word. You have the first letter.",3,"l",["I have a sore t{hroat} and I can’t swallow.","A thermometer shows your t{emperature}.","She has been v{omiting} all night.","I can’t stop s{neezing}; it must be an allergy."]],
+["Illnesses: causes and treatments","Choose the correct answer.",3,"c",[["For a cut, you put a ___ on it.",["plaster","painkiller","antibiotic","bandage"],0],["For an infection, you take ___.",["antibiotics","plasters","bandages","ice"],0],["For an allergic reaction, take ___ tablets.",["antihistamine","antiseptic","painkiller","stitch"],0],["For a headache, take ___.",["painkillers","a plaster","antibiotics","stitches"],0],["“He’s unconscious” means he ___.",["can’t hear or feel anything","is very tired","has a cold","is being sick"],0],["He has high blood ___.",["pressure","pain","fever","bruise"],0]]],
+["Clothes: materials","Complete the missing word. You have the first letter.",3,"l",["She wore a c{otton} vest.","He has a d{enim} waistcoat.","I bought a l{ace} top.","It’s a s{ilk} scarf.","He wore a v{elvet} bow tie.","The coat has a f{ur} collar."]],
+["Clothes: fit, style and verbs","Choose the correct answer.",3,"c",[["A top with long arms is ___.",["long-sleeved","sleeveless","hooded"],0],["She usually ___ black clothes.",["wears","dresses","dress"],0],["They ___ their children in jeans and T-shirts.",["wear","dress","dresses"],1],["That tie doesn’t really ___ your shirt.",["go with","get up","dress up"],0],["A ___ person wears fashionable and attractive clothes.",["stylish","scruffy","casual"],0]]],
+["Air travel","Complete the missing word. You have the first letter.",3,"l",["The c{abin} crew tell passengers to fasten their seat belts.","In an emergency, use the e{mergency} exit.","There isn’t much l{egroom} in economy class.","We waited at the g{ate} to board.","The airport t{erminal} is divided into Arrivals and Departures."]],
+["Phrasal verbs: drop off and pick up","Complete with a phrasal verb in the past tense: drop off, pick up.",2,"f",["My husband {dropped} me off at the airport two hours before.","I {picked up} my luggage at baggage reclaim.","A friend {picked} me up at the airport.","The bus {dropped} us off at the terminal."]],
+["Confusing adverbs","Choose the correct adverb.",4,"c",[["I can’t talk now. I’m busy ___.",["at the moment","actually"],0],["It looks cheap, but ___ it’s quite expensive.",["actually","at the moment"],0],["___ of the film, everyone clapped.",["At the end","In the end"],0],["We tried many places and ___ found a hotel.",["at the end","in the end"],1],["Have you found a job ___?",["still","yet"],1],["She ___ lives in the same town.",["still","yet"],0]]],
+["Compound adjectives (personality)","Complete with a compound adjective from the Vocabulary Bank list.",3,"f",["He shouts at the waiters: he’s so {bad-tempered}.","She never lends money; she’s very {tight-fisted}.","He says one thing to me and another to others: he’s {two-faced}.","I’m {open-minded} about new ideas."]],
+["Fog, mist and smog","Complete with: fog, mist, smog.",2,"f",["{Smog} is caused by pollution and occurs in big cities.","{Fog} is thicker than mist and can be found in towns and the country.","{Mist} isn’t usually very thick and often occurs near the sea.","In the city, {smog} makes it hard to breathe."]],
+["Adjectives to describe weather","Complete the forecast with: changeable, clear, heavy, icy, settled.",3,"f",["There will be {heavy} rain in the north.","The roads will be dangerous because they’re {icy}.","In the south we’ll have {clear} skies.","The weather will be {changeable}, with some showers and sunny periods.","It should become more {settled} over the weekend."]],
+["Extreme weather","Complete the missing word. You have the first letter.",2,"l",["A t{ornado} is a violent spinning storm.","A t{yphoon} is what a hurricane is called in Asia.","The m{onsoon} is the rainy season in southern Asia."]],
+["Pronunciation","Choose the correct answer.",3,"c",[["Which word has the /dʒ/ sound?",["chair","jacket","shop","kitchen"],1],["Which word has the /ʃ/ sound?",["machine","church","cat","juice"],0],["Which word has the /tʃ/ sound?",["chef","cheese","school","shirt"],1],["Which word has the /k/ sound?",["character","chair","chef","machine"],0],["Which syllable is stressed in “allergic”?",["al-","-ler-","-gic"],1],["Which syllable is stressed in “temperature”?",["tem-","-pe-","-ra-","-ture"],0]]]];
+const E4=[{h:"A) GRAMMAR",s:gs4.map((a,i)=>sc(a,g4[i]))},{h:"B) VOCABULARY",s:v4.map(a=>sc(a,a[4]))}];
+const EX=[E1,E2,E3,E4];let D=E1,cur=0;
+function load(n){cur=n;D=EX[n];reset();window.scrollTo(0,0)}
+
+const $=s=>document.querySelector(s);
+const norm=s=>s.toLowerCase().replace(/[’‘]/g,"'").replace(/won't/g,"will not").replace(/can't/g,"cannot").replace(/n't/g," not").replace(/'ve/g," have").replace(/'ll/g," will").replace(/'m/g," am").replace(/[.,!?]+$/,"").replace(/\s+/g," ").trim();
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const L="abcd";
+let checked=false;
+
+function build(){
+ const root=$("#exam");root.textContent="";
+ D.forEach(p=>{
+  root.append(el("div","part",p.h));
+  p.s.forEach((s,si)=>{
+   const sec=el("div","sec");s.el=sec;
+   const h=el("h3","",(si+1)+". "+s.t+". ");
+   h.append(el("em","",s.i+" "),el("span","mk","")); s.mk=h.lastChild;
+   h.firstChild.textContent=(si+1)+". "+s.t+". ";
+   const ol=el("ol");
+   s.items=s.x.map(x=>{
+    const li=el("li");const it={li,blanks:[],sel:-1,ok:null};
+    if(s.k==="c"){
+     li.append(x[0]);
+     const o=el("div","opts");o.setAttribute("role","radiogroup");
+     it.opts=x[1].map((t,i)=>{
+      const b=el("button","opt",L[i]+") "+t);b.type="button";b.setAttribute("role","radio");b.setAttribute("aria-checked","false");
+      b.onclick=()=>{if(checked)return;it.sel=i;it.opts.forEach((q,j)=>q.setAttribute("aria-checked",j===i))};
+      o.append(b);return b});
+     it.ans=x[2];li.append(o);
+    }else{
+     const re=/\{([^}]*)\}/g;let last=0,m;
+     while((m=re.exec(x))){
+      const pre=x.slice(last,m.index);li.append(pre);
+      const a=m[1].split("|");const lt=s.k==="l"?pre.slice(-1):"";
+      const inp=el("input","b");inp.type="text";inp.autocomplete="off";inp.autocapitalize="off";inp.spellcheck=false;
+      inp.setAttribute("aria-label","Answer");
+      inp.style.width=(Math.max(...a.map(z=>z.length))+2)+"ch";
+      const tick=el("span","t");
+      li.append(inp,tick);
+      it.blanks.push({inp,tick,a,lt});last=m.index+m[0].length;
+     }
+     li.append(x.slice(last));
+    }
+    ol.append(li);return it});
+   sec.append(h,ol);root.append(sec);
+  });
+ });
+}
+const key=s=>norm(s).replace(/[-\s]/g,"");
+function blankOk(b){
+ const u=b.inp.value;if(!u.trim())return false;
+ const full=b.a.map(z=>key(b.lt+z));
+ return full.includes(key(u))||full.includes(key(b.lt+u));
+}
+function round5(n){return Math.round(n*2)/2}
+function check(){
+ checked=true;let tot=0,max=0;const part=[0,0],pm=[0,0];
+ D.forEach((p,pi)=>p.s.forEach(s=>{
+  let good=0;
+  s.items.forEach(it=>{
+   let ok;
+   if(it.opts){ok=it.sel===it.ans;it.opts.forEach((b,i)=>{b.classList.remove("ok","bad");if(i===it.sel)b.classList.add(ok?"ok":"bad");if(!ok&&i===it.ans)b.classList.add("ok")})}
+   else{ok=true;it.blanks.forEach(b=>{const r=blankOk(b);b.tick.className="t "+(r?"ok":"bad");b.tick.textContent=r?"✓":"✗ ";if(!r){b.tick.append(el("span","fix",b.a.map(z=>b.lt+z).join(" / ")));ok=false}})}
+   if(ok)good++;
+  });
+  const sc=round5(good/s.items.length*s.m);s.mk.textContent=sc+" / "+s.m;
+  part[pi]+=sc;pm[pi]+=s.m;
+ }));
+ tot=part[0]+part[1];max=pm[0]+pm[1];
+ $("#gs").textContent="G "+part[0]+" / "+pm[0];$("#vs").textContent="V "+part[1]+" / "+pm[1];
+ $("#pc").textContent=Math.round(tot/max*100);$("#sheet").classList.add("done");
+ $("#msg").textContent="Total: "+tot+" / "+max;$("#nxt").hidden=cur>=EX.length-1;
+}
+function show(){
+ checked=true;
+ D.forEach(p=>p.s.forEach(s=>s.items.forEach(it=>{
+  if(it.opts){it.sel=it.ans;it.opts.forEach((b,i)=>{b.setAttribute("aria-checked",i===it.ans);b.classList.toggle("ok",i===it.ans)})}
+  else it.blanks.forEach(b=>{b.inp.value=b.a[0];b.inp.classList.add("rev")});
+ })));
+ $("#msg").textContent="Respuestas mostradas. Pulsa Empezar de nuevo para repetir.";
+}
+function reset(){
+ const n=$("#nm").value;checked=false;build();$("#nm").value=n;
+ ["gs","vs"].forEach((i,k)=>$("#"+i).textContent=k?"V –":"G –");
+ $("#pc").textContent="–";$("#sheet").classList.remove("done");
+ $("#msg").textContent="Rellena el examen y pulsa Corregir.";
+ $("#nxt").hidden=true;$("#sub").textContent="Files 1 – 4A · Examen "+(cur+1);[...$("#tabs").children].forEach((b,i)=>b.setAttribute("aria-checked",i===cur));
+}
+$("#chk").onclick=check;$("#shw").onclick=show;$("#rst").onclick=reset;$("#nxt").onclick=()=>load(cur+1);
+EX.forEach((_,i)=>{const b=el("button","opt","Examen "+(i+1));b.type="button";b.setAttribute("role","radio");b.onclick=()=>load(i);$("#tabs").append(b)});
+load(0);
+</script>
+</body>
+</html>
